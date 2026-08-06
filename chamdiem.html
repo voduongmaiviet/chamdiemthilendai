@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Chấm Điểm Thi Lên Đai</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="style_chamdiem.css">
+</head>
+<body>
+
+<div class="header">
+  <h2 id="lblTitle">QUYỀN TRUY CẬP: ...</h2>
+  <div>
+    <button class="btn-red" onclick="logout()">Đăng Xuất</button>
+  </div>
+</div>
+
+<div class="setup-box" id="adminArea" style="display:none;">
+  <strong style="color: var(--yellow);">Ban Điều Hành:</strong> Gọi từ 1 đến 8 võ sinh vào thảm thi đấu (Ngăn cách bằng dấu phẩy):
+  <br><br>
+  <div style="display: flex; gap: 10px;">
+    <input type="text" id="inpDanhSachVS" placeholder="Ví dụ: VS01, VS02, VS03, VS04">
+    <button onclick="kichHoatLuotThi()">KÍCH HOẠT LƯỢT THI</button>
+    <button class="btn-green" onclick="xuatExcelTongHop()">📊 XUẤT EXCEL TỔNG HỢP</button>
+  </div>
+</div>
+
+<div class="subject-banner">
+  <div id="lblStepInfo" style="color: #8b949e; font-size: 14px; font-weight: bold; margin-bottom: 5px;">TIẾN TRÌNH: BƯỚC 1/5</div>
+  <div class="subject-title" id="lblSubjectName">ĐANG CHẤM: 1. KỸ THUẬT</div>
+</div>
+
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Mã Số Thi</th>
+        <th id="thSubjectLabel">Điểm (Thang 10)</th>
+        <th>Trạng Thái</th>
+      </tr>
+    </thead>
+    <tbody id="tbBodyThiSinh">
+    </tbody>
+  </table>
+</div>
+
+<div class="action-area">
+  <button class="btn-submit-all" id="btnMainSubmit" onclick="guiDiemVaChuyenMon()">👉 GỬI ĐIỂM KỸ THUẬT & TIẾP TỤC</button>
+</div>
+
+<script type="module" src="script_chamdiem.js"></script>
+</body>
+</html>

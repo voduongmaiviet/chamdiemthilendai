@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Đăng Nhập Hệ Thống Chấm Thi</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style_index.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>HỆ THỐNG CHẤM THI LÊN ĐAI</h2>
+  <div class="sub">Võ Đường Mai Việt</div>
+  
+  <form id="loginForm">
+    <div class="form-group">
+      <label>Tên đăng nhập:</label>
+      <select id="slRole">
+        <option value="gk1">Giám Khảo 1</option>
+        <option value="gk2">Giám Khảo 2</option>
+        <option value="gk3">Giám Khảo 3</option>
+        <option value="gk4">Giám Khảo 4</option>
+        <option value="gk5">Giám Khảo 5</option>
+        <option value="vosinh">Võ Sinh xem kết quả</option>
+      </select>
+    </div>
+
+    <div class="form-group" id="passArea">
+      <label>Mật khẩu:</label>
+      <input type="password" id="inpPass" placeholder="Nhập mật khẩu" style="background-color: #333; color: white;">
+      <span class="eye" id="btnTogglePass">👁️</span>
+    </div>
+    
+    <button type="submit" class="btn">VÀO HỆ THỐNG</button>
+    <div class="err" id="errBlock">⚠️ Mật khẩu Giám khảo không chính xác!</div>
+  </form>
+</div>
+
+<script src="script_index.js"></script>
+</body>
+</html>

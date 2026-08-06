@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Bảng Kết Quả</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style_ketqua.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>BẢNG ĐIỂM TRỰC TIẾP LƯỢT THI</h2>
+  <div class="sub-title">Hội Đồng Thi Lên Đai</div>
+  
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Mã Số Thi</th>
+          <th>Kỹ Thuật</th>
+          <th>Quyền</th>
+          <th>Đối Luyện</th>
+          <th>Đối Kháng</th>
+          <th>Thể Lực</th>
+          <th>Số GK</th>
+          <th>Điểm ĐTB</th>
+          <th>Trạng Thái</th>
+        </tr>
+      </thead>
+      <tbody id="tblDanhSachVoSinh">
+        <tr>
+          <td colspan="9" style="text-align: center; color: #8b949e; padding: 30px;">⏱️ Đang kết nối đồng bộ lượt thi hiện tại...</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  
+  <div class="live-indicator">
+    <div class="dot"></div>
+    <span>Tự động làm sạch bảng cũ và hiển thị lượt mới theo lệnh Điều Hành</span>
+  </div>
+</div>
+
+<script type="module" src="script_ketqua.js"></script>
+</body>
+</html>

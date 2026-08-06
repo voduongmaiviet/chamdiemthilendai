@@ -1,0 +1,32 @@
+:root { 
+  --bg: #0d1117; --panel: #161b22; --border: #30363d; --white: #f5f7fa; 
+  --green: #2ecc71; --blue: #1d6ff2; --red: #e63946; --yellow: #f1c40f; 
+}
+* { box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--white); padding: 15px; }
+
+.header { max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; background: var(--panel); padding: 15px; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 15px; }
+.setup-box { background: var(--panel); border: 1px solid var(--border); padding: 15px; border-radius: 8px; max-width: 1000px; margin: auto; margin-bottom: 15px; }
+.setup-box input { padding: 10px; background: #010409; border: 1px solid var(--border); color: #fff; border-radius: 4px; width: 350px; font-size: 14px; }
+
+button { padding: 10px 20px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; color: #fff; background: var(--blue); }
+.btn-red { background: var(--red); }
+.btn-green { background: #27ae60; }
+
+.subject-banner { max-width: 1000px; margin: auto; background: #010409; border: 2px solid var(--yellow); padding: 15px; text-align: center; border-radius: 10px; margin-bottom: 20px; }
+.subject-title { font-size: 24px; font-weight: bold; color: var(--yellow); text-transform: uppercase; }
+
+.table-container { max-width: 1000px; margin: auto; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; margin-bottom: 20px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 15px; border-bottom: 1px solid var(--border); }
+th { background: #1f242c; color: var(--blue); font-weight: bold; text-transform: uppercase; font-size: 14px; }
+
+.inp-score { width: 100px; padding: 8px; text-align: center; background: #010409; border: 1px solid var(--border); color: #fff; border-radius: 6px; font-size: 16px; font-weight: bold; }
+.inp-score:focus { border-color: var(--yellow); outline: none; }
+
+.action-area { max-width: 1000px; margin: auto; text-align: center; margin-bottom: 40px; }
+.btn-submit-all { background: var(--green); padding: 15px 40px; font-size: 18px; border-radius: 8px; box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3); }
+.btn-submit-all:hover { background: #219653; }
+
+.badge-dau { color: var(--green); font-weight: bold; }
+.badge-rot { color: var(--red); font-weight: bold; }
